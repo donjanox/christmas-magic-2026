@@ -22,3 +22,9 @@ El archivo world.js contiene el escenario, los personajes, las animaciones, la c
 ## Recursos
 
 Three.js y sus módulos se distribuyen bajo su [licencia MIT](THREE-LICENSE.txt). Los materiales y el árbol proceden de [Poly Haven](https://polyhaven.com/) bajo CC0. Se incluyen brown_leather, velour_velvet, wool_boucle, oak_wood_planks, fir_sapling, snow_02, cobblestone_05, weathered_peeling_timber y rough_plaster_brick_02.
+
+## Licencia
+
+El código original está bajo [licencia MIT](LICENSE). Los recursos de terceros conservan las licencias indicadas arriba.
+
+[Descargar la versión offline](https://github.com/donjanox/christmas-magic-2026/releases/latest/download/Christmas-Magic-2026.html)
